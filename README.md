@@ -17,7 +17,7 @@ sudo chmod 777 ~/icamera_demo
 sudo chmod 777 ~/icamera_demo/ConsumerMosaicDemo.sh
 sudo chmod 777 ~/icamera_demo/ConsumerMosaicDemo
 cd ~/icamera_demo
-unzip libs_linux_x86.zip -d ./
+unzip libs_linux_x86_demo.zip -d ./
 sudo ./ConsumerMosaicDemo.sh
 ``` 
 
