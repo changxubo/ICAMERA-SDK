@@ -1,4 +1,8 @@
 # ICAMERA DEMO
+## RTSP Stream Address
+```bash
+rtsp://127.0.0.1:30554/live/icamera
+```
 ## Install Dependencies
 ```bash
 sudo apt update
