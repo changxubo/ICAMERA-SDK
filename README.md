@@ -12,10 +12,12 @@ sudo apt install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools
 
 ## Build and Run
 ```bash
+
 sudo chmod 777 ~/icamera_demo
-sudo chmod 777 ~/icamera_demo/src/ConsumerMosaicDemo.sh
-sudo chmod 777 ~/icamera_demo/src/ConsumerMosaicDemo
-cd ~/icamera_demo/src
+sudo chmod 777 ~/icamera_demo/ConsumerMosaicDemo.sh
+sudo chmod 777 ~/icamera_demo/ConsumerMosaicDemo
+cd ~/icamera_demo
+unzip libs_linux_x86.zip -d ./
 sudo ./ConsumerMosaicDemo.sh
 ``` 
 

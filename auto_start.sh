@@ -31,8 +31,8 @@ log_warning() {
 
 # Get the directory where this script is located
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-DEMO_EXECUTABLE="${SCRIPT_DIR}/src/ConsumerMosaicDemo"
-DEMO_SCRIPT="${SCRIPT_DIR}/src/ConsumerMosaicDemo.sh"
+DEMO_EXECUTABLE="${SCRIPT_DIR}/ConsumerMosaicDemo"
+DEMO_SCRIPT="${SCRIPT_DIR}/ConsumerMosaicDemo.sh"
 
 log "Starting ICAMERA Demo Auto Start Script"
 log "Script directory: ${SCRIPT_DIR}"
@@ -128,10 +128,10 @@ start_demo() {
     # Check if we need sudo
     if check_root; then
         log "Running demo script directly (already root)"
-        exec ./src/ConsumerMosaicDemo.sh "$@"
+        exec ./ConsumerMosaicDemo.sh "$@"
     else
         log "Running demo script with sudo"
-        exec sudo ./src/ConsumerMosaicDemo.sh "$@"
+        exec sudo ./ConsumerMosaicDemo.sh "$@"
     fi
 }
 
